@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CH582F LED control</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <main>
+    <header>WEACT / CH582F <span>PA8</span></header>
+    <h1>LED control</h1>
+    <div class="lamp" aria-hidden="true"></div>
+    <p id="status" role="status">Connect to CH582F LED to begin.</p>
+    <div class="switch">
+      <button id="on" disabled>On</button>
+      <button id="off" disabled>Off</button>
+    </div>
+    <button id="connect">Connect Bluetooth</button>
+    <small>Last acknowledged command · No sensor feedback</small>
+  </main>
+</body>
+</html>

@@ -1,0 +1,16 @@
+* { box-sizing: border-box }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #0a1517; color: #effaf6; font: 1rem/1.5 system-ui }
+main { width: min(92vw, 26rem); padding: clamp(1.25rem,5vw,2.35rem); text-align: center; border: 1px solid #315252; border-radius: 1.5rem; background: #122427 }
+header { display: flex; justify-content: space-between; font: bold .8rem monospace; letter-spacing: .12em; color: #98ddce }
+h1 { font-size: 2rem; margin-bottom: 0 }
+.lamp { margin: 2rem auto; width: 5rem; aspect-ratio: 1; background: #354b4c; border-radius: 50%; outline: 1px solid #537070; outline-offset: 7px }
+body[data-led="on"] .lamp { background: #84ffba; box-shadow: 0 0 55px #56ffac80 }
+body[data-led="off"] .lamp { background: #091516 }
+p { min-height: 3em; overflow-wrap: anywhere }
+.switch { display: flex; gap: .75rem; margin-bottom: .75rem }
+button { width: 100%; padding: .85rem; font: inherit; font-weight: 650; border: 1px solid #67918b; border-radius: .75rem; background: #1d393c; color: inherit; cursor: pointer }
+#connect { background: #9af0d9; color: #102828 }
+button:disabled { opacity: .48; cursor: default }
+button:focus-visible { outline: 3px solid white; outline-offset: 3px }
+button:hover:enabled { filter: brightness(1.14) }
+small { display: block; margin-top: 1.4rem; color: #aec4c2 }

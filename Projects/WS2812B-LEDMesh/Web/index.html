@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#191d20">
+<title>LightCraft Studio</title>
+<link rel="icon" href="assets/icons/favicon.svg">
+<link rel="stylesheet" href="css/style.css">
+<script defer src="js/bluetooth.js"></script>
+<script defer src="js/animations.js"></script>
+<script defer src="js/matrix.js"></script>
+<script defer src="js/controls.js"></script>
+<script defer src="js/app.js"></script>
+</head>
+<body>
+<header><img src="assets/images/logo.svg" width="30" alt=""><h1>LightCraft Studio</h1><span id="status" role="status">Disconnected</span><button id="connect">Connect</button></header>
+<nav aria-label="Studio"><small>Workspace</small><button data-page="Controls"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M18 12a6 6 0 1 1-12 0 6 6 0 1 1 12 0"/></svg>Controls</button><button data-page="Pixel Art"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>Pixel Art</button><button data-page="Effects"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13 3l2.4 7L22 12l-6.6 2L13 21l-2.5-7L4 12l6.5-2zM4 2v5M1.5 4.5h5"/></svg>Effects</button><button data-page="Text"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7V4h16v3M12 4v16M8 20h8"/></svg>Text</button><small>Library</small><button data-page="Favorites"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21 3 12C-2 4 7 0 12 7 17 0 26 4 21 12Z"/></svg>Favorites</button><button data-page="Saved"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 3h13l4 4v14H3V3zM7 3v7h9V3M7 21v-7h10v7"/></svg>Saved</button><button data-page="Settings"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 2h6l.6 3 2.6 1.5 3-.5 1 5-2 1v2l2 2-3 4-3-1-2 1-1 2H9l-1-3-2-1-3 .5-2-5 2-1v-2L1 9l3-4 3 1 2-1zM16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0"/></svg>Settings</button></nav>
+<main>
+<section id="preview">
+<div class="heading"><div><h2>Matrix Preview</h2><small>8 × 8 Matrix</small></div><button class="fold" aria-label="Toggle preview" aria-expanded="true"></button></div>
+<div class="content"><div id="matrix" aria-label="LED matrix"></div>
+<div class="transport"><button id="prev" aria-label="Previous effect"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5v14M19 5 8 12l11 7z"/></svg></button><button id="play" aria-label="Play"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4v16l13-8z"/></svg><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button><button id="next" aria-label="Next effect"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M19 5v14M5 5l11 7-11 7z"/></svg></button></div></div>
+</section>
+<section id="workspace"><div class="heading"><h2 id="title">Quick Effects</h2><button class="fold" aria-label="Toggle workspace" aria-expanded="true"></button></div><div class="content" id="tools"></div></section>
+</main>
+<aside><section id="inspector"><div class="heading"><h2>Inspector</h2><button class="fold" aria-label="Toggle inspector" aria-expanded="true"></button></div>
+<div class="content">
+<label class="row power"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v10M6 5a10 10 0 1 0 12 0"/></svg> Power<input type="checkbox" id="power" role="switch" checked></label>
+<div class="group"><label for="brightness">Brightness <output id="level"></output></label><input type="range" id="brightness" min="0" max="100"></div>
+<div class="group"><label for="hex">Color Picker</label>
+<canvas width="360" height="168" id="palette" aria-label="Color spectrum. Use the HEX field for keyboard input."></canvas>
+<div class="colors"><input id="hue" aria-label="Hue" type="range" min="0" max="359"><input type="color" id="swatch" aria-label="Pick color"><input id="hex" maxlength="7" spellcheck="false"><button id="restore">Original colors</button></div>
+</div>
+<div class="group"><label for="speed">Speed <output id="pace"></output></label><input id="speed" type="range" min="0" max="100"></div>
+</div></section></aside>
+<footer>CH582F <b>·</b> WS2812B <b>·</b> 8×8 Matrix <b>·</b> 64 LEDs <span>v1.0.0</span></footer>
+<div id="notice" role="status" hidden></div>
+</body></html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 510" font-family="Arial,sans-serif" font-size="17" fill="#eff6f8">
+<title>CH582F to WS2812B wiring with a 74AHCT125 level shifter</title>
+<rect width="1020" height="510" rx="16" fill="#101518"/>
+<text x="36" y="48" font-size="26" font-weight="bold">LightCraft Studio · One 8×8 panel</text>
+<g fill="#1b2429" stroke="#45525b" stroke-width="2"><rect x="35" y="155" width="205" height="177" rx="12"/><rect x="362" y="155" width="245" height="177" rx="12"/><rect x="765" y="155" width="215" height="177" rx="12"/></g>
+<g fill="none" stroke-width="4"><path d="M240 240H362M607 240h37l6-9 10 18 10-18 10 18 10-18 10 18 7-9h58" stroke="#befa78"/><path d="M490 155V100H873V155" stroke="#ff9378"/><path d="M132 332V406H873V332M430 332V406M543 332V406" stroke="#8dc5ff"/></g>
+<g text-anchor="middle"><text x="137" y="190">WeAct CH582F</text><text x="137" y="215" fill="#abbcc8">USB powered</text><text x="202" y="246">PA14</text><text x="132" y="315">GND</text>
+<text x="490" y="182">VCC</text><text x="485" y="210" font-weight="bold">74AHCT125</text><text x="396" y="246">1A</text><text x="573" y="246">1Y</text><text x="430" y="315">1OE (low)</text><text x="543" y="315">GND</text>
+<text x="873" y="182">+5 V</text><text x="873" y="210">WS2812B</text><text x="800" y="246">DIN</text><text x="873" y="315">GND</text>
+<text x="675" y="215" fill="#befa78">330 Ω</text><text x="681" y="87" fill="#ff9378">External regulated +5 V</text><text x="510" y="438" fill="#8dc5ff">Common ground · Include external supply negative</text><text x="510" y="477" fill="#bccad1">100 nF at buffer VCC · 1000 µF across panel supply · Observe polarity</text></g></svg>

@@ -1,0 +1,18 @@
+{
+  "name": "LightCraft",
+  "version": "0.1.0",
+  "description": "WeAct CH582F SPI0 DMA driver, graphics and effects for one 8x8 WS2812B panel.",
+  "platforms": [
+    "ch32v"
+  ],
+  "frameworks": [
+    "noneos-sdk"
+  ],
+  "headers": [
+    "lightcraft.h"
+  ],
+  "build": {
+    "includeDir": "include",
+    "srcDir": "src"
+  }
+}

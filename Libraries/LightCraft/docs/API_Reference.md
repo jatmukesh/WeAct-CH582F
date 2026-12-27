@@ -6,7 +6,7 @@ Include `<lightcraft.h>`. The API uses one shared 8×8 canvas. Call it from one 
 
 | Call | Behavior |
 | --- | --- |
-| `LightCraft_Init()` | After setting the clock to 60 MHz, configure SPI0, set brightness 10, reset orientation and send black. |
+| `LightCraft_Init()` | After setting the clock to 60 MHz, configure SPI0, set brightness 10, reset rotation to 0° and select straight rows and send black. |
 | `LightCraft_SetBrightness(level)` | Scale output on the next Show. Zero blanks the display and 255 preserves the original channel values. |
 | `LightCraft_SetPixelXY(x,y,r,g,b)` | Write one logical pixel. Out-of-range coordinates are ignored. |
 | `LightCraft_GetPixelXY(x,y)` | Return the unscaled LC_Color, or black outside the canvas. |
@@ -26,8 +26,8 @@ LightCraft_Show();
 | Call | Behavior |
 | --- | --- |
 | `LightCraft_SetRotation(degrees)` | Clockwise unsigned multiples of 90, wrapped at 360. Other angles leave the setting unchanged. |
-| `LightCraft_SetSerpentine(enabled)` | Reverse odd physical rows when true, the default. |
-| `LightCraft_Index(x,y)` | Return physical index 0–63 or −1 if outside the canvas. |
+| `LightCraft_SetSerpentine(enabled)` | Defaults to `false` after initialization. Call `LightCraft_SetSerpentine(true)` after `LightCraft_Init()` to reverse odd physical rows. |
+| `LightCraft_Index(x,y)` | Return the physical index (0–63) or −1 outside the canvas. The [default mapping](Matrix_Mapping.md) uses `8 * y + x`. |
 
 The constants LC_WIDTH, LC_HEIGHT and LC_COUNT are 8, 8 and 64 respectively.
 

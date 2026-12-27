@@ -13,4 +13,4 @@ Disconnect power before wiring. Use a regulated 5 V supply and wiring rated for 
 
 Follow the buffer package pinout. Disable unused outputs and give unused inputs defined levels. Add 100 nF across buffer power and 1000 µF rated at least 6.3 V across panel power, observing polarity. Avoid driving DIN while the panel is unpowered. See [Adafruit's wiring guidance](https://learn.adafruit.com/adafruit-neopixel-uberguide/best-practices).
 
-Use DIN at the first pixel. Leave DOUT and SPI clock disconnected. Logical (0,0) is top left. The first row runs left to right, the second right to left. For straight rows call `LightCraft_SetSerpentine(false)` after initialization in src/main.c. For rotation use `LightCraft_SetRotation(90)`, 180 or 270. Rebuild after a mapping change.
+Use DIN at the first pixel. Leave DOUT and SPI clock disconnected. Logical (0,0) is top left. Every row runs left to right. The second row starts with LED 9 on the left and ends with LED 16 on the right. For a zigzag panel, change the call in src/main.c to `LightCraft_SetSerpentine(true)`. For rotation use `LightCraft_SetRotation(90)`, 180 or 270. Rebuild after a mapping change.

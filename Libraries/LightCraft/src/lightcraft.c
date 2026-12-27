@@ -6,7 +6,7 @@ static uint8_t brightness;
 void LightCraft_Init(void)
 {
     LightCraft_SetRotation(0);
-    LightCraft_SetSerpentine(true);
+    LightCraft_SetSerpentine(false);    // Default zigzag mapping turned OFF
     LightCraft_SetBrightness(10);
     WS2812B_Init();
     LightCraft_Clear();

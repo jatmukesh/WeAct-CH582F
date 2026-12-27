@@ -18,7 +18,7 @@ Open [LightCraft Studio](http://127.0.0.1:8000/) on the same computer. Use HTTPS
 
 ## Build and upload
 
-1. Wire the unpowered panel following the [diagram](images/wiring.svg). Use PA14, a 5 V logic buffer, separate panel power and a shared ground. The default orientation starts at top left with alternating rows.
+1. Wire the unpowered panel following the [diagram](images/wiring.svg). Use PA14, a 5 V logic buffer, separate panel power and a shared ground. Pixel 1 is at the top left. Every row runs left to right, matching Studio.
 2. Install PlatformIO Core or the VS Code PlatformIO extension, Git and the WCH USB driver on Windows. Open this project directory. Install the community platform once, then build.
 
    ```powershell

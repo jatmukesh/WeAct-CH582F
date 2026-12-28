@@ -89,5 +89,20 @@ function loop(now) {
 }
 refresh();requestAnimationFrame(loop);
 
+// Register LightCraft Studio service worker
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", async () => {
+    try {
+      const registration =
+        await navigator.serviceWorker.register("./sw.js");
 
+      console.log(
+        "LightCraft Studio PWA registered:",
+        registration.scope
+      );
+    } catch (error) {
+      console.error("Service worker registration failed:", error);
+    }
+  });
+}
 
